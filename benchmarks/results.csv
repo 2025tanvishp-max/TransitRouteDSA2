@@ -1,0 +1,11 @@
+algorithm,stations,connections,repeats,median_runtime_ms,min_runtime_ms,max_runtime_ms,states_allocated,queue_pushes,queue_pops,relaxation_attempts,successful_relaxations,correctness_output
+station_only_baseline,100,180,7,3.0986,2.8092,34.3427,100,126,126,360,125,reachable
+state_expanded_primary,100,180,7,6.5833,4.5142,300.8493,600,309,309,1063,308,reachable
+station_only_baseline,300,600,7,5.0503,4.5485,6.118,300,384,384,1200,383,reachable
+state_expanded_primary,300,600,7,4.1958,4.053,4.758,1800,950,950,3672,949,reachable
+station_only_baseline,600,1400,7,5.6311,5.3425,6.1447,600,822,822,2800,821,reachable
+state_expanded_primary,600,1400,7,5.3561,5.1376,5.4913,3600,2145,2145,9321,2144,reachable
+station_only_baseline,1000,2500,7,7.6429,7.3008,8.0435,1000,1431,1431,5000,1430,reachable
+state_expanded_primary,1000,2500,7,7.8314,7.7077,8.0748,6000,3830,3830,17302,3829,reachable
+station_only_baseline,1500,4000,7,11.1638,10.9031,13.7025,1500,2178,2178,8000,2177,reachable
+state_expanded_primary,1500,4000,7,11.4431,11.0992,11.9731,9000,5994,5994,28569,5993,reachable
